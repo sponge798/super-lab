@@ -1,0 +1,6 @@
+Name,Address,Role,Platform,Owner
+LINUX01,192.168.56.31,Server,Linux,Lab
+LINUX02,192.168.56.32,Server,Linux,Lab
+DOCKER01,192.168.56.50,DockerHost,Linux,Lab
+MONITOR01,192.168.56.60,Monitoring,Linux,Lab
+APP01,192.168.56.70,Application,Linux,Lab

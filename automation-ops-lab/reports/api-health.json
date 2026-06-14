@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-06-14T10:28:25",
+  "checks": [
+    {
+      "url": "https://example.com",
+      "ok": true,
+      "status": 200,
+      "elapsed_ms": 1470.16,
+      "error": ""
+    }
+  ]
+}

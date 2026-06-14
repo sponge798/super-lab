@@ -1,0 +1,4 @@
+﻿"ComputerName","ServiceName","ExpectedStatus","ActualStatus","Healthy","Error","CheckedAt"
+"localhost","Spooler","Running","Running","True","","2026-06-12T22:38:41"
+"localhost","WinRM","Running","Stopped","False","","2026-06-12T22:38:41"
+"localhost","W32Time","Running","Running","True","","2026-06-12T22:38:41"

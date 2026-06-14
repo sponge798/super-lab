@@ -1,0 +1,12 @@
+---
+- name: Install common packages on Linux lab hosts
+  hosts: linux
+  become: true
+  gather_facts: true
+  tasks:
+    - name: Install configured packages
+      ansible.builtin.apt:
+        name: "{{ lab_packages }}"
+        state: present
+        update_cache: true
+      when: ansible_facts.os_family == "Debian"

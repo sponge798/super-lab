@@ -1,0 +1,10 @@
+---
+- name: Collect basic inventory from Linux hosts
+  hosts: linux
+  gather_facts: true
+  tasks:
+    - name: Render local Linux inventory fragment
+      ansible.builtin.template:
+        src: "../templates/linux-inventory.md.j2"
+        dest: "/tmp/{{ inventory_hostname }}-inventory.md"
+        mode: "0644"

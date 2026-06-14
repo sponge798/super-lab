@@ -1,0 +1,2 @@
+﻿"ComputerName","Manufacturer","Model","Domain","UserName","OS","OSVersion","LastBootTime","CpuName","CpuCores","CpuLogical","MemoryGB","Disks","CollectedAt"
+"雪碧爱喝可乐","ASUSTeK COMPUTER INC.","ASUS TUF Gaming A15 FA507RM_FA507RM","WORKGROUP","雪碧爱喝可乐\抽象","Microsoft Windows 11 家庭版 中文版","10.0.26200","2026/6/12 4:45:42","AMD Ryzen 7 6800H with Radeon Graphics         ","8","16","15.25","C::38.33GB free/151.76GB total; D::216.92GB free/523.42GB total; F::367.72GB free/407.78GB total; G::110.55GB free/301.17GB total","2026-06-12T22:39:25"

@@ -1,0 +1,11 @@
+lab_timezone: Asia/Shanghai
+lab_packages:
+  - curl
+  - git
+  - htop
+  - vim
+  - unzip
+lab_users:
+  - name: ops
+    groups: sudo
+    shell: /bin/bash

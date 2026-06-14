@@ -1,0 +1,37 @@
+---
+- name: Collect Linux health facts
+  hosts: linux
+  gather_facts: true
+  tasks:
+    - name: Check disk usage
+      ansible.builtin.command: df -h /
+      register: disk_root
+      changed_when: false
+
+    - name: Check memory usage
+      ansible.builtin.command: free -h
+      register: memory
+      changed_when: false
+
+    - name: Check listening ports
+      ansible.builtin.command: ss -lnt
+      register: ports
+      changed_when: false
+
+    - name: Save host health summary
+      ansible.builtin.copy:
+        dest: "/tmp/{{ inventory_hostname }}-health.txt"
+        mode: "0644"
+        content: |
+          Host: {{ inventory_hostname }}
+          Address: {{ ansible_host | default(inventory_hostname) }}
+          OS: {{ ansible_distribution }} {{ ansible_distribution_version }}
+
+          Disk:
+          {{ disk_root.stdout }}
+
+          Memory:
+          {{ memory.stdout }}
+
+          Ports:
+          {{ ports.stdout }}
